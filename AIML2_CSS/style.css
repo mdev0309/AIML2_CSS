@@ -4,6 +4,10 @@ h1{
 p{
     color: green;
 }
+button{
+    color:red
+    background-color:yellow
+}
 body{
     background-color:antiquewhite
 }
