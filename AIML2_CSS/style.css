@@ -9,5 +9,6 @@ button{
     background-color:yellow;
 }
 body{
-    background-color:antiquewhite
+    /* background-color:rgb(255, 255, 0); */
+    background-color:#FFFF00; 
 }
