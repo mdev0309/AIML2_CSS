@@ -1,14 +1,31 @@
-h1{
+/* h1 {
     color: blue;
 }
-p{
+
+p {
     color: green;
 }
-button{
-    color:red;
-    background-color:yellow;
+
+button {
+    color: red;
+    background-color: yellow;
 }
-body{
-    /* background-color:rgb(255, 255, 0); */
-    background-color:#FFFF00; 
+
+body {
+    /* background-color: rgb(255, 255, 0); */
+    background-color: #FFFF00;
+
+/* 
+* {
+    color: green;
 }
+
+h1 {
+    color: blue;
+} */ 
+ /* #box {
+    background-color: red;
+}
+.heading {
+    color: red
+} */
